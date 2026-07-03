@@ -1,6 +1,6 @@
 # Verde - Digital Twin for CO₂ Emissions in Urban Settings
 
-Verde is a cutting-edge React.js web application that serves as a digital twin platform for visualizing, analyzing, and optimizing CO₂ emissions in urban environments. The platform is specifically designed for green architects, city planners, and environmental researchers.
+Verde is a cutting-edge React.js web application that serves as a digital twin platform for visualizing, analyzing, and optimizing CO₂ emissions in urban environments. The platform is specifically designed for green architects, city planners, and environmental researchers
 
 ## Features
 
