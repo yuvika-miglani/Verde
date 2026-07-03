@@ -96,6 +96,12 @@ npm run build
 
 The output will be in the `dist/` directory, ready for deployment to any static hosting service.
 
+
+## 📞 Contact
+
+
+For inquiries, please reach out to [yuvika.miglani@gmail.com](mailto:yuvika.miglani@gmail.com).
+
 ## License
 
 This project is proprietary and confidential. All rights reserved.
